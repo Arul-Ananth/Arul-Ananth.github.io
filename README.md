@@ -157,3 +157,13 @@ npm run build
 ```
 
 The generated `dist/` directory and installed `node_modules/` directory are intentionally ignored by Git.
+
+## Contributing
+
+Suggestions and fixes are welcome.
+
+1. Fork this repository.
+2. Create a branch: `git checkout -b my-change`
+3. Run `npm install` and `npm run dev` to check your change locally.
+4. Run `npm run build` to make sure the production build still works.
+5. Push the branch to your fork and open a pull request against `main`.
